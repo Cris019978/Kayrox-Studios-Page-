@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KAYROX STUDIOS — Kairo Studios | Ecosistema Offline-First</title>
+    <meta
+      name="description"
+      content="Sitio web estático oficial de Kairo Studios (Kayrox Studios): Veyra: Missions & Friends, Vixy : Wave y BoxShell."
+    />
+    <meta property="og:title" content="KAYROX STUDIOS — Kairo Studios | Ecosistema Offline-First" />
+    <meta
+      property="og:description"
+      content="Estudio independiente de software y videojuegos con filosofía offline-first. Descubre Veyra: Missions & Friends, Vixy : Wave y BoxShell."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#050507" />
+
+    <!-- Tipografía geométrica limpia con fallback local instantáneo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body class="is-loading">
+    <!-- Pantalla de carga inicial y transición de URLs -->
+    <div
+      class="loading-screen"
+      id="loadingScreen"
+      role="status"
+      aria-live="polite"
+      aria-label="Cargando sistema y enlaces de KAYROX STUDIOS"
+    >
+      <span class="cal-tick cal-top" aria-hidden="true"></span>
+      <span class="cal-tick cal-bottom" aria-hidden="true"></span>
+      <span class="cal-tick cal-left" aria-hidden="true"></span>
+      <span class="cal-tick cal-right" aria-hidden="true"></span>
+
+      <div class="loading-center">
+        <img
+          src="./assets/aistudio/be62e67be012da3f3f058fcddcb08c92_1b19605d.jpg"
+          alt="Monograma de KAYROX STUDIOS"
+          class="loading-brand-mark"
+          width="176"
+          height="176"
+          referrerpolicy="no-referrer"
+        />
+        <p class="loading-brand-title">KAYROX STUDIOS</p>
+        <p class="loading-status-text" id="loadingStatusText">LOADING SYSTEMS...</p>
+      </div>
+
+      <div class="loading-bottom">
+        <div class="loading-anim-wrap">
+          <video
+            id="loadingLoopVideo"
+            class="loading-loop-video"
+            src="./assets/aistudio/K_V_Loop_1_1cad990a.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            aria-hidden="true"
+          ></video>
+        </div>
+        <div class="loading-bar-group">
+          <div class="loading-bar-track" aria-hidden="true">
+            <div class="loading-bar-fill" id="loadingBarFill"></div>
+          </div>
+          <span class="loading-percent" id="loadingPercent">0%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Enlace de salto accesible -->
+    <a class="skip-link" href="#proyectos">Ir a los proyectos</a>
+
+    <!-- Cabecera principal (Contrato de 3 zonas: Marca, Navegación, Acción) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#inicio" class="brand-lockup" aria-label="Inicio de KAYROX STUDIOS">
+          <img
+            src="./assets/aistudio/be62e67be012da3f3f058fcddcb08c92_1b19605d.jpg"
+            alt="Logotipo geométrico de KAYROX STUDIOS"
+            class="brand-logo"
+            width="36"
+            height="36"
+            referrerpolicy="no-referrer"
+          />
+          <span class="brand-name">KAYROX STUDIOS</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Navegación principal">
+          <a href="#proyectos" class="nav-link">Proyectos</a>
+          <a href="#identidad" class="nav-link">Identidad V</a>
+          <a href="#filosofia" class="nav-link">Filosofía</a>
+          <a href="#contacto" class="nav-link">Ecosistema</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#proyectos" class="btn btn-primary btn-sm">Explorar Veyra</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+            aria-label="Abrir menú de navegación"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menú móvil compacto -->
+      <div class="mobile-menu" id="mobileMenu" hidden>
+        <div class="container mobile-menu-inner">
+          <a href="#proyectos" class="mobile-nav-link">Proyectos</a>
+          <a href="#identidad" class="mobile-nav-link">Identidad V</a>
+          <a href="#filosofia" class="mobile-nav-link">Filosofía</a>
+          <a href="#contacto" class="mobile-nav-link">Ecosistema</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <!-- Hero del estudio -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="hero-kicker">Kairo Studios · División Kayrox</p>
+            <h1 class="hero-title">
+              Software local e independiente diseñado para funcionar sin depender de la nube.
+            </h1>
+            <p class="hero-description">
+              En <strong>Kairo Studios</strong> construimos herramientas cotidianas y experiencias
+              interactivas bajo una filosofía <em>offline-first</em>: datos en tu dispositivo,
+              rendimiento nativo y arquitectura limpia sin telemetría invasiva.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#proyectos" class="btn btn-primary">Ver los 3 proyectos</a>
+              <a href="#identidad" class="btn btn-ghost">Sistema visual K · V</a>
+            </div>
+
+            <div class="hero-meta-strip" aria-label="Resumen del ecosistema">
+              <span>03 proyectos principales</span>
+              <span aria-hidden="true">·</span>
+              <span>Veyra listo para uso</span>
+              <span aria-hidden="true">·</span>
+              <span>Arquitectura 100% local</span>
+            </div>
+          </div>
+
+          <div class="hero-visual-frame">
+            <div class="visual-stage" id="heroStage">
+              <video
+                id="heroLoopVideo"
+                class="stage-media is-active"
+                src="./assets/aistudio/K_V_Loop_1_1cad990a.mp4"
+                autoplay
+                muted
+                loop
+                playsinline
+                aria-label="Transición geométrica continua entre el emblema K de Kairo Studios y la V de Veyra"
+              ></video>
+              <img
+                id="heroSplashImage"
+                class="stage-media"
+                src="./assets/aistudio/1797474834339_e4791cf6.jpg"
+                alt="Pantalla de arranque de KAYROX STUDIOS con monograma geométrico"
+                referrerpolicy="no-referrer"
+                loading="eager"
+              />
+              <div class="stage-scrim" aria-hidden="true"></div>
+              <div class="stage-caption">
+                <span class="stage-caption-title" id="stageTitle">Transición K ↔ V</span>
+                <span class="stage-caption-sub" id="stageSub">Identidad cinética del estudio</span>
+              </div>
+            </div>
+
+            <div class="stage-switcher stage-switcher-3" role="tablist" aria-label="Vista del estudio">
+              <button
+                type="button"
+                class="stage-tab is-active"
+                role="tab"
+                aria-selected="true"
+                data-stage="loop"
+              >
+                Loop geométrico K · V
+              </button>
+              <button
+                type="button"
+                class="stage-tab"
+                role="tab"
+                aria-selected="false"
+                data-stage="splash"
+              >
+                Sistema Kayrox Studios
+              </button>
+              <button
+                type="button"
+                class="stage-tab stage-tab-action"
+                id="replayLoadingBtn"
+              >
+                Probar carga
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección principal: Los 3 proyectos en orden exacto -->
+      <section class="projects-section" id="proyectos">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">Portafolio principal</p>
+              <h2 class="section-title">Tres pilares bajo el sello de Kairo Studios</h2>
+            </div>
+            <p class="section-lead">
+              Cada proyecto mantiene independencia operativa en el dispositivo del usuario, con una
+              jerarquía técnica pensada para durar.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- 1. Veyra: Missions & Friends -->
+            <article class="project-card project-card-ready" data-project="veyra">
+              <div class="card-top">
+                <span class="project-index">01</span>
+                <span class="status-badge status-ready">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Listo · Disponible
+                </span>
+              </div>
+
+              <div class="project-identity">
+                <div class="project-logo-wrap">
+                  <img
+                    src="./assets/aistudio/1797431891480_698b7c03.jpg"
+                    alt="Logotipo de Veyra: brújula geométrica minimalista"
+                    class="project-logo"
+                    width="56"
+                    height="56"
+                    referrerpolicy="no-referrer"
+                  />
+                </div>
+                <div class="project-heading-group">
+                  <h3 class="project-title">Veyra: Missions &amp; Friends</h3>
+                  <p class="project-subtitle">Proyecto completado · Ecosistema Kairo Studios</p>
+                </div>
+              </div>
+
+              <p class="project-summary">
+                El proyecto insignia ya completado y listo dentro de Kairo Studios. Diseñado para
+                organizar misiones diarias, hábitos compartidos y retos entre amigos con sincronía
+                ligera y control total de tu progreso.
+              </p>
+
+              <ul class="project-specs">
+                <li>
+                  <span class="spec-label">Estado</span>
+                  <span class="spec-value">Listo / Disponible (v1.0)</span>
+                </li>
+                <li>
+                  <span class="spec-label">Enfoque</span>
+                  <span class="spec-value">Misiones personales y círculos cercanos</span>
+                </li>
+                <li>
+                  <span class="spec-label">Identidad</span>
+                  <span class="spec-value">Emblema brújula y variantes en V</span>
+                </li>
+              </ul>
+
+              <div class="card-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm"
+                  data-modal="veyra-download"
+                  data-url-key="veyraDownload"
+                >
+                  Descargar
+                </button>
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-modal="veyra-repo"
+                  data-url-key="veyraRepo"
+                >
+                  Repositorio
+                </button>
+                <button type="button" class="btn btn-ghost btn-sm" data-modal="veyra-info">
+                  Información
+                </button>
+              </div>
+            </article>
+
+            <!-- 2. Vixy : Wave -->
+            <article class="project-card" data-project="vixy">
+              <div class="card-top">
+                <span class="project-index">02</span>
+                <span class="status-badge status-dev">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <polyline points="12 7 12 12 15 14"></polyline>
+                  </svg>
+                  En desarrollo · Offline-first
+                </span>
+              </div>
+
+              <div class="project-identity">
+                <div class="project-logo-wrap">
+                  <img
+                    src="./assets/aistudio/4166b6c81675816f2cda221c9927c16b_094abd63.jpg"
+                    alt="Logotipo de Vixy : Wave: nota musical y barras de onda minimalistas"
+                    class="project-logo"
+                    width="56"
+                    height="56"
+                    referrerpolicy="no-referrer"
+                  />
+                </div>
+                <div class="project-heading-group">
+                  <h3 class="project-title">Vixy : Wave</h3>
+                  <p class="project-subtitle">Reproductor de audio · 100% local</p>
+                </div>
+              </div>
+
+              <p class="project-summary">
+                Reproductor de audio 100% offline-first concebido para bibliotecas locales de alta
+                fidelidad. Proyectado para conectar servicios opcionales de metadatos en el futuro
+                sin sacrificar jamás su independencia local.
+              </p>
+
+              <ul class="project-specs">
+                <li>
+                  <span class="spec-label">Motor</span>
+                  <span class="spec-value">Reproducción nativa sin conexión</span>
+                </li>
+                <li>
+                  <span class="spec-label">Proyección</span>
+                  <span class="spec-value">Puente modular para metadatos</span>
+                </li>
+                <li>
+                  <span class="spec-label">Principio</span>
+                  <span class="spec-value">Cero cuentas ni streaming obligatorio</span>
+                </li>
+              </ul>
+
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary btn-sm" data-modal="vixy-info">
+                  Arquitectura
+                </button>
+                <button type="button" class="btn btn-ghost btn-sm" data-modal="vixy-roadmap">
+                  Hoja de ruta
+                </button>
+              </div>
+            </article>
+
+            <!-- 3. BoxShell -->
+            <article class="project-card" data-project="boxshell">
+              <div class="card-top">
+                <span class="project-index">03</span>
+                <span class="status-badge status-dev">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"></polygon>
+                  </svg>
+                  En desarrollo · Godot 4 / Android
+                </span>
+              </div>
+
+              <div class="project-identity">
+                <div class="project-logo-wrap">
+                  <img
+                    src="./assets/aistudio/a64cfc9a829a077d5f06f6cddb60e99f_d337e83e.jpg"
+                    alt="Logotipo de BoxShell: hexágono blanco minimalista con grieta orgánica"
+                    class="project-logo"
+                    width="56"
+                    height="56"
+                    referrerpolicy="no-referrer"
+                  />
+                </div>
+                <div class="project-heading-group">
+                  <h3 class="project-title">BoxShell</h3>
+                  <p class="project-subtitle">Juego de puzzles · Godot 4 para Android</p>
+                </div>
+              </div>
+
+              <p class="project-summary">
+                Juego de puzzles 100% local desarrollado en Godot 4 para Android. Reúne más de 50
+                mecánicas y niveles entre 2D, 3D e ilusiones ópticas, donde las reglas pueden
+                romperse en silencio mediante un pantallazo rojo distorsionado.
+              </p>
+
+              <ul class="project-specs">
+                <li>
+                  <span class="spec-label">Contenido</span>
+                  <span class="spec-value">+50 mecánicas en 2D, 3D e ilusiones</span>
+                </li>
+                <li>
+                  <span class="spec-label">Ruptura</span>
+                  <span class="spec-value">Pantallazo rojo sin avisos ni pausas</span>
+                </li>
+                <li>
+                  <span class="spec-label">Plataforma</span>
+                  <span class="spec-value">Android · Ejecución 100% local</span>
+                </li>
+              </ul>
+
+              <div class="card-actions">
+                <button type="button" class="btn btn-secondary btn-sm" data-modal="boxshell-info">
+                  Mecánicas
+                </button>
+                <button type="button" class="btn btn-danger-ghost btn-sm" id="triggerGlitchBtn">
+                  Simular ruptura
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección de Identidad Geométrica: Variantes en "V" de Veyra y lenguaje del estudio -->
+      <section class="identity-section" id="identidad">
+        <div class="container identity-grid">
+          <div class="identity-copy">
+            <p class="section-kicker">Sistema visual</p>
+            <h2 class="section-title">Variantes geométricas en «V» y transiciones suaves</h2>
+            <p class="identity-text">
+              La identidad gráfica de <strong>Kairo Studios</strong> nace de trazos capsulares y
+              proporciones matemáticas puras. En <strong>Veyra</strong>, la letra «V» evoluciona
+              entre el núcleo circular de exploración y el trazo cinético que se transforma desde el
+              monograma «K».
+            </p>
+
+            <div class="variant-controls" role="group" aria-label="Variantes geométricas de Veyra">
+              <button type="button" class="variant-btn is-active" data-variant="capsule">
+                V · Capsular
+              </button>
+              <button type="button" class="variant-btn" data-variant="compass">
+                V · Brújula
+              </button>
+              <button type="button" class="variant-btn" data-variant="split">
+                V · Dual
+              </button>
+            </div>
+          </div>
+
+          <div class="identity-showcase">
+            <div class="svg-stage" aria-live="polite">
+              <!-- Variantes SVG limpias con transiciones suaves -->
+              <svg
+                id="veyraVariantSvg"
+                class="variant-svg is-capsule"
+                viewBox="0 0 240 160"
+                width="240"
+                height="160"
+                role="img"
+                aria-label="Variante geométrica en V de Veyra"
+              >
+                <!-- Variante 1: V Capsular (del loop K-V) -->
+                <g class="v-group v-capsule">
+                  <rect x="64" y="34" width="38" height="72" rx="19" transform="rotate(-26 83 70)" fill="currentColor" />
+                  <rect x="114" y="28" width="40" height="104" rx="20" transform="rotate(28 134 80)" fill="currentColor" />
+                </g>
+
+                <!-- Variante 2: V Brújula angular -->
+                <g class="v-group v-compass">
+                  <circle cx="120" cy="80" r="56" fill="none" stroke="currentColor" stroke-width="10" stroke-dasharray="78 10" />
+                  <polygon points="100,46 120,114 140,46 120,66" fill="currentColor" />
+                </g>
+
+                <!-- Variante 3: V Dual geométrica -->
+                <g class="v-group v-split">
+                  <path d="M58 34 L108 126 L124 126 L80 34 Z" fill="currentColor" />
+                  <path d="M132 126 L182 34 L158 34 L120 106 Z" fill="currentColor" opacity="0.72" />
+                </g>
+              </svg>
+
+              <div class="svg-caption">
+                <span id="variantName">V Capsular · Trazo orgánico en bucle</span>
+                <span id="variantDesc">Sincronizada con la transición cinética K ↔ V</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección Filosofía Offline-First -->
+      <section class="philosophy-section" id="filosofia">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">Principios de ingeniería</p>
+              <h2 class="section-title">Filosofía Offline-First</h2>
+            </div>
+          </div>
+
+          <div class="pillars-grid">
+            <div class="pillar-item">
+              <span class="pillar-num">01</span>
+              <h3 class="pillar-title">Soberanía en el dispositivo</h3>
+              <p class="pillar-desc">
+                El software pertenece a quien lo ejecuta. Tus misiones, tu colección musical y tus
+                partidas residen localmente sin depender de servidores externos para arrancar.
+              </p>
+            </div>
+
+            <div class="pillar-item">
+              <span class="pillar-num">02</span>
+              <h3 class="pillar-title">Rendimiento sin lastre</h3>
+              <p class="pillar-desc">
+                Interfaces ligeras, transiciones fluidas en escritorio y móvil, y cero procesos
+                ocultos que consuman batería o ancho de banda innecesario.
+              </p>
+            </div>
+
+            <div class="pillar-item">
+              <span class="pillar-num">03</span>
+              <h3 class="pillar-title">Conectividad opcional</h3>
+              <p class="pillar-desc">
+                Cuando un proyecto contempla servicios de red —como metadatos futuros en Vixy :
+                Wave—, estos operan como módulos complementarios, nunca como candado.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de página limpio -->
+    <footer class="site-footer" id="contacto">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img
+            src="./assets/aistudio/be62e67be012da3f3f058fcddcb08c92_1b19605d.jpg"
+            alt="Emblema de KAYROX STUDIOS"
+            width="28"
+            height="28"
+            class="footer-logo"
+            referrerpolicy="no-referrer"
+          />
+          <div>
+            <p class="footer-title">KAYROX STUDIOS · Kairo Studios</p>
+            <p class="footer-sub">Software offline-first, herramientas locales y videojuegos.</p>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="#proyectos">Veyra</a>
+          <a href="#proyectos">Vixy : Wave</a>
+          <a href="#proyectos">BoxShell</a>
+          <a href="#identidad">Identidad</a>
+        </div>
+
+        <p class="footer-copy">© 2026 Kairo Studios · Sitio estático preparado para GitHub Pages</p>
+      </div>
+    </footer>
+
+    <!-- Modal accesible de información y acciones -->
+    <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-card">
+        <div class="modal-header">
+          <div>
+            <p class="modal-kicker" id="modalKicker">Kairo Studios</p>
+            <h3 class="modal-title" id="modalTitle">Detalle del proyecto</h3>
+          </div>
+          <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Cerrar ventana">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-body" id="modalBody"></div>
+
+        <div class="modal-footer" id="modalFooter"></div>
+      </div>
+    </div>
+
+    <!-- Overlay de simulación de ruptura silenciosa de BoxShell -->
+    <div class="glitch-overlay" id="glitchOverlay" hidden aria-hidden="true">
+      <div class="glitch-scanlines"></div>
+      <div class="glitch-slice glitch-slice-1"></div>
+      <div class="glitch-slice glitch-slice-2"></div>
+      <div class="glitch-core">
+        <span class="glitch-msg">REGLA INTERRUMPIDA · SIN PAUSA</span>
+      </div>
+    </div>
+
+    <!-- Aviso breve accesible para acciones placeholder -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
